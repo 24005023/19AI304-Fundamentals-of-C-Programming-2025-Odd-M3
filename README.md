@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 27/11/2025
+# Date :14/12/26
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -202,7 +202,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M3
 # IAPR-3- Module 3 - FoC
-# Date:27/11/2025
+# Date: 14/12/26
 # Ex.No:13
   Formulate a C program to reverse a string entered by the user and display the reversed string.
 # Date : 
@@ -278,7 +278,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
-# Date : 27/11/2025
+# Date : 14/12/26
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
